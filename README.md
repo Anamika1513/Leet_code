@@ -88,6 +88,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Anamika1513/Leet_code/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Anamika1513/Leet_code/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Anamika1513/Leet_code/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Anamika1513/Leet_code/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -136,6 +137,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Anamika1513/Leet_code/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Anamika1513/Leet_code/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/Anamika1513/Leet_code/tree/master/2652-sum-multiples) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Anamika1513/Leet_code/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Anamika1513/Leet_code/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Anamika1513/Leet_code/tree/master/3783-mirror-distance-of-an-integer) |
 | [3945-digit-frequency-score](https://github.com/Anamika1513/Leet_code/tree/master/3945-digit-frequency-score) |
