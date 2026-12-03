@@ -81,6 +81,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Anamika1513/Leet_code/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1512-number-of-good-pairs](https://github.com/Anamika1513/Leet_code/tree/master/1512-number-of-good-pairs) |
 | [1572-matrix-diagonal-sum](https://github.com/Anamika1513/Leet_code/tree/master/1572-matrix-diagonal-sum) |
+| [1748-sum-of-unique-elements](https://github.com/Anamika1513/Leet_code/tree/master/1748-sum-of-unique-elements) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Anamika1513/Leet_code/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1920-build-array-from-permutation](https://github.com/Anamika1513/Leet_code/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Anamika1513/Leet_code/tree/master/1929-concatenation-of-array) |
@@ -233,6 +234,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [0771-jewels-and-stones](https://github.com/Anamika1513/Leet_code/tree/master/0771-jewels-and-stones) |
 | [1436-destination-city](https://github.com/Anamika1513/Leet_code/tree/master/1436-destination-city) |
 | [1512-number-of-good-pairs](https://github.com/Anamika1513/Leet_code/tree/master/1512-number-of-good-pairs) |
+| [1748-sum-of-unique-elements](https://github.com/Anamika1513/Leet_code/tree/master/1748-sum-of-unique-elements) |
 | [3945-digit-frequency-score](https://github.com/Anamika1513/Leet_code/tree/master/3945-digit-frequency-score) |
 ## Simulation
 |  |
@@ -359,6 +361,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [0912-sort-an-array](https://github.com/Anamika1513/Leet_code/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/Anamika1513/Leet_code/tree/master/1051-height-checker) |
 | [1512-number-of-good-pairs](https://github.com/Anamika1513/Leet_code/tree/master/1512-number-of-good-pairs) |
+| [1748-sum-of-unique-elements](https://github.com/Anamika1513/Leet_code/tree/master/1748-sum-of-unique-elements) |
 ## Matrix
 |  |
 | ------- |
