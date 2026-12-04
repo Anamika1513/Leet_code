@@ -89,6 +89,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Anamika1513/Leet_code/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Anamika1513/Leet_code/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Anamika1513/Leet_code/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2899-last-visited-integers](https://github.com/Anamika1513/Leet_code/tree/master/2899-last-visited-integers) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Anamika1513/Leet_code/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Prefix Sum
 |  |
@@ -251,6 +252,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [1929-concatenation-of-array](https://github.com/Anamika1513/Leet_code/tree/master/1929-concatenation-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Anamika1513/Leet_code/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Anamika1513/Leet_code/tree/master/2169-count-operations-to-obtain-zero) |
+| [2899-last-visited-integers](https://github.com/Anamika1513/Leet_code/tree/master/2899-last-visited-integers) |
 | [3498-reverse-degree-of-a-string](https://github.com/Anamika1513/Leet_code/tree/master/3498-reverse-degree-of-a-string) |
 ## Divide and Conquer
 |  |
